@@ -1,0 +1,232 @@
+/*
+1. BOX MODEL
+Create a profile card with a fixed width and height.
+Add padding, a border, and margin.
+Compare how its total dimensions change with
+content-box versus border-box.
+*/
+
+/*
+2. BOX-SIZING RESET
+Create a global CSS reset that applies
+box-sizing: border-box to every element,
+including pseudo-elements.
+*/
+
+/*
+3. FLEXBOX NAVIGATION
+Build a responsive navigation bar using Flexbox.
+Include a logo on the left and navigation links
+on the right. Use gap and justify-content to
+control spacing.
+*/
+
+/*
+4. FLEXBOX ALIGNMENT
+Create a parent container with a child element.
+Use Flexbox to center the child both horizontally
+and vertically without using margin hacks.
+*/
+
+/*
+5. FLEXBOX MAIN AND CROSS AXIS
+Create a container with four cards.
+Experiment with flex-direction, justify-content,
+align-items, flex-wrap, and gap.
+Observe how changing flex-direction affects
+the main and cross axes.
+*/
+
+/*
+6. CSS GRID LAYOUT
+Build a dashboard layout using CSS Grid.
+Include a header, sidebar, main content area,
+and footer. Use grid-template-columns and
+grid-template-rows to control the layout.
+*/
+
+/*
+7. FLEXBOX VS. GRID
+Build a product gallery containing six cards.
+First implement it using Flexbox, then rebuild
+it using Grid. Compare how each handles rows,
+columns, and alignment.
+*/
+
+/*
+8. RESPONSIVE DESIGN
+Build a three-column card layout for desktop.
+Use media queries to change it to two columns
+on tablets and one column on mobile devices.
+*/
+
+/*
+9. MOBILE-FIRST DESIGN
+Create a webpage with a navigation bar, hero
+section, and content grid. Write the base styles
+for mobile first, then use min-width media queries
+to progressively enhance the desktop layout.
+*/
+
+/*
+10. RESPONSIVE IMAGES
+Create a responsive image component that fills
+its container without overflowing.
+Use max-width, height, and object-fit appropriately.
+*/
+
+/*
+11. CSS POSITIONING
+Create a card with a badge positioned in its
+top-right corner. Use position: relative on the
+card and position: absolute on the badge.
+*/
+
+/*
+12. FIXED VS. STICKY POSITIONING
+Create a fixed back-to-top button and a sticky
+navigation bar. Compare their behavior while
+scrolling the page.
+*/
+
+/*
+13. CSS SPECIFICITY
+Create conflicting CSS rules using element,
+class, and ID selectors. Determine which styles
+are applied and explain why.
+Then refactor the rules to avoid unnecessary
+specificity.
+*/
+
+/*
+14. CSS CASCADE
+Create multiple CSS rules targeting the same
+element. Experiment with selector specificity
+and source order to determine which declaration
+wins. Inspect the result in browser DevTools.
+*/
+
+/*
+15. CSS DEBUGGING
+Create a component with intentionally conflicting
+styles. Use browser DevTools to identify which
+rules are overriding others. Fix the problem
+without relying on !important.
+*/
+
+/*
+16. RESPONSIVE UNITS
+Build a typography layout using px, em, rem,
+%, vw, and vh. Change the parent font size and
+viewport dimensions to observe how each unit
+responds.
+*/
+
+/*
+17. CSS OVERFLOW
+Create a container with content that exceeds
+its dimensions. Experiment with overflow:
+hidden, scroll, and auto. Then fix a simulated
+mobile horizontal overflow problem without
+simply hiding the overflow.
+*/
+
+/*
+18. Z-INDEX AND STACKING
+Create two overlapping cards and a modal.
+Use z-index and positioning to control their
+stacking order. Experiment with opacity and
+transform to observe how stacking contexts
+affect child elements.
+*/
+
+/*
+19. CSS PSEUDO-CLASSES
+Create a form with text inputs, checkboxes,
+and buttons. Use :hover, :focus, :active,
+:disabled, and :checked to style different
+interaction states.
+*/
+
+/*
+20. CSS PSEUDO-ELEMENTS
+Create a custom button with a decorative icon
+using ::before or ::after. Also use ::placeholder
+to style an input's placeholder text.
+*/
+
+/*
+21. CSS VARIABLES
+Create a theme using CSS custom properties.
+Define variables for primary color, background,
+text color, spacing, and border radius.
+Use var() throughout your stylesheet.
+*/
+
+/*
+22. LIGHT AND DARK THEMES
+Build a component that supports light and dark
+themes. Use CSS variables and a class or data
+attribute on the root element to switch themes.
+*/
+
+/*
+23. TRANSITIONS
+Create a button with hover, focus, and active
+states. Use CSS transitions to smoothly animate
+background color, transform, and box-shadow.
+*/
+
+/*
+24. CSS ANIMATIONS
+Create a loading spinner using @keyframes.
+Control its duration, timing function, and
+iteration count.
+*/
+
+/*
+25. BEM NAMING CONVENTION
+Build a reusable product card using BEM naming.
+Use the block__element--modifier convention
+to style its title, description, image, and
+featured state.
+*/
+
+/*
+26. DISPLAY PROPERTIES
+Create three elements and experiment with
+display: block, inline, inline-block, and none.
+Observe how each affects layout and dimensions.
+*/
+
+/*
+27. VISIBILITY VS. OPACITY VS. DISPLAY
+Create three elements and hide each using
+display: none, visibility: hidden, and opacity: 0.
+Compare their layout space, visibility, and
+interactivity.
+*/
+
+/*
+28. RESPONSIVE TAILWIND LAYOUT
+Using Tailwind CSS, build a responsive card grid.
+Use mobile-first breakpoint prefixes to display
+one column on mobile, two on medium screens,
+and three on large screens.
+*/
+
+/*
+29. TAILWIND COMPONENT
+Using Tailwind CSS, create a reusable-looking
+profile card with padding, rounded corners,
+shadow, typography, background colors, and
+hover states. Avoid writing custom CSS.
+*/
+
+/*
+30. RESPONSIVE LAYOUT DEBUGGING
+Build a page that intentionally breaks on mobile.
+Introduce a fixed-width container, oversized image,
+and long unbroken text. Use DevTools to identify
+the causes and fix the layout at different widths.
+*/
